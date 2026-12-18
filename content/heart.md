@@ -1,6 +1,6 @@
 # Heart
 
-This chapter introduces cardiac affective signals. You will explore ECG, PPG, remote PPG, heart rate, and heart-rate variability using your own recorded video and physiological data.
+This chapter introduces cardiac affective signals. You will explore ECG, PPG, remote PPG, heart rate, and heart-rate variability using sample data or your own recorded video and physiological data.
 
 <details>
 <summary><strong>Notebook</strong></summary>
